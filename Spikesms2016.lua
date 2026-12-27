@@ -46,9 +46,24 @@ tbl[#tbl + 1] = {
 	MusicLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Audios/krovat.mp3"
 }
 tbl[#tbl + 1] = {
-	Name = "ШИПЫ - krovat' (sc ver)",
+	Name = "ШИПЫ - krovat' (reverse)",
 	IconLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Pics/krovat.jpe",
 	MusicLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Audios/krovat2.mp3"
+}
+tbl[#tbl + 1] = {
+	Name = "ШИПЫ - vandal+ [NO RELEASE]",
+	IconLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Pics/krovat.jpe",
+	MusicLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Audios/vandal.mp3"
+}
+tbl[#tbl + 1] = {
+	Name = "ШИПЫ - стрипсы [NO RELEASE]",
+	IconLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Pics/krovat.jpe",
+	MusicLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Audios/strips.mp3"
+}
+tbl[#tbl + 1] = {
+	Name = "ШИПЫ - onda andar 1 mixtape [NO RELEASE]",
+	IconLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Pics/krovat.jpe",
+	MusicLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Audios/mixtape.mp3"
 }
 tbl[#tbl + 1] = {
 	Name = "ШИПЫ - WebShooter1100",
