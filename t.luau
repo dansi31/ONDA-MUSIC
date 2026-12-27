@@ -167,7 +167,7 @@ local function DownloadAsset(url, filename, label, isImage)
 			.. " | path: " .. uniquePath .. " | size: " .. #body)
 	end
 
-	print(label .. " OK -> " .. asset .. "  [" .. uniquePath .. "]")
+	--print(label .. " OK -> " .. asset .. "  [" .. uniquePath .. "]")
 	return asset
 end
 
