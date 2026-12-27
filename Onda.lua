@@ -2,37 +2,37 @@ tbl = {}
 
 tbl[#tbl + 1] = {
 	Name = "ONDA ANDAR - thunderbird",
-	IconLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Pics/wonderland33.jpeg",
+	IconLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Pics/wonderland33.jpg",
 	MusicLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Audios/thunderbird.mp3"
 }
 tbl[#tbl + 1] = {
 	Name = "ONDA ANDAR - no one",
-	IconLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Pics/wonderland33.jpeg",
+	IconLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Pics/wonderland33.jpg",
 	MusicLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Audios/no_one.mp3"
 }
 tbl[#tbl + 1] = {
 	Name = "ONDA ANDAR - 7 stars",
-	IconLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Pics/wonderland33.jpeg",
+	IconLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Pics/wonderland33.jpg",
 	MusicLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Audios/7stars.mp3"
 }
 tbl[#tbl + 1] = {
 	Name = "ONDA ANDAR - toy robots",
-	IconLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Pics/wonderland33.jpeg",
+	IconLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Pics/wonderland33.jpg",
 	MusicLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Audios/toy_robots.mp3"
 }
 tbl[#tbl + 1] = {
 	Name = "ONDA ANDAR - blue trash bag",
-	IconLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Pics/wonderland33.jpeg",
+	IconLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Pics/wonderland33.jpg",
 	MusicLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Audios/blue_trash_bag.mp3"
 }
 tbl[#tbl + 1] = {
 	Name = "ONDA ANDAR - come home",
-	IconLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Pics/wonderland33.jpeg",
+	IconLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Pics/wonderland33.jpg",
 	MusicLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Audios/come_home.mp3"
 }
 tbl[#tbl + 1] = {
 	Name = "ONDA ANDAR - tin woodman",
-	IconLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Pics/wonderland33.jpeg",
+	IconLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Pics/wonderland33.jpg",
 	MusicLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Audios/tin_woodman.mp3"
 }
 tbl[#tbl + 1] = {
