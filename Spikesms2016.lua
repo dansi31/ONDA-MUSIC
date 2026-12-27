@@ -66,7 +66,7 @@ tbl[#tbl + 1] = {
 	MusicLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Audios/webshooter1100.mp3"
 }
 tbl[#tbl + 1] = {
-	Name = "ШИПЫ (spikeheadd) - RедBull Music",
+	Name = "ШИПЫ - RедBull Music",
 	IconLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Pics/redbull.jpg",
 	MusicLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Audios/redbull.mp3"
 }
