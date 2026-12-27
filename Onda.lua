@@ -426,21 +426,6 @@ tbl[#tbl + 1] = {
 	MusicLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Audios/wir.mp3"
 }
 tbl[#tbl + 1] = {
-	Name = "ШИПЫ - krovat'",
-	IconLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Pics/krovat.jpe",
-	MusicLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Audios/krovat.mp3"
-}
-tbl[#tbl + 1] = {
-	Name = "ШИПЫ - krovat' (sc ver)",
-	IconLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Pics/krovat.jpe",
-	MusicLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Audios/krovat2.mp3"
-}
-tbl[#tbl + 1] = {
-	Name = "ШИПЫ, VZk1ll - Smokin' Sexy Style!! #darxxk_kore #2k16",
-	IconLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Pics/smoking.jpeg",
-	MusicLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Audios/smoking.mp3"
-}
-tbl[#tbl + 1] = {
 	Name = "ШИПЫ - Raid_Shadow_HODMembers",
 	IconLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Pics/raid_shadow.jpeg",
 	MusicLink = "https://github.com/dansi31/ONDA-MUSIC/raw/refs/heads/main/Audios/raid_shadow.mp3"
